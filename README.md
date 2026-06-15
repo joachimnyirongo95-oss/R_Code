@@ -139,8 +139,7 @@ clean_data<-na.omit(clean_data)
 sum(clean_data$Under_Immunized) 
 sum(clean_data$Zero_Dose) 
 
-write.csv(clean_data, file = "mydata.csv", row.names = TRUE)
-library(GJRM) 
+write.csv(clean_data, file = "mydata.csv", row.names = TRUE) 
 #importing spatial data for Malawian district 
 districts = st_read(dsn = "Districts.shp", stringsAsFactors = FALSE) #Merging spatial data with the ditrict proportions for zero dose and under immunised  
 districts_sp <- as(districts, "Spatial") 
